@@ -7,9 +7,9 @@ A full-featured bookstore web app built with React. Browse and search a live boo
 ## Features
 
 - Live book catalog powered by the Google Books API — search by title, author, or keyword
-- Genre filtering and sorting (price, rating, relevance)
+- Genre filtering and sorting  
 - Persistent cart with quantity management
-- Authentication via Firebase (email/password and Google sign-in)
+- Authentication via Firebase (email/password)
 - Protected checkout flow with order summary
 - Fully responsive design
 
@@ -41,7 +41,7 @@ src/
 
 - Node.js 18+
 - A Firebase project with Email/Password enabled
-- (Optional) A Google Books API key for a higher rate limit
+
 
 ### Installation
 
