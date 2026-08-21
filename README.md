@@ -2,7 +2,7 @@
 
 A full-featured bookstore web app built with React. Browse and search a live book catalog, manage a cart, sign in with email or Google, and complete a checkout flow.
 
-**[Live Demo](#)** · **[Report a Bug](#)**
+**[Live Demo](https://book-nest-kanu.vercel.app/)**  
 
 ## Features
 
@@ -40,7 +40,7 @@ src/
 ### Prerequisites
 
 - Node.js 18+
-- A Firebase project with Email/Password and Google sign-in enabled
+- A Firebase project with Email/Password enabled
 - (Optional) A Google Books API key for a higher rate limit
 
 ### Installation
@@ -89,14 +89,5 @@ npm run build
 | `/login` | Sign in / sign up | |
 | `/checkout` | Order summary and payment | Yes |
 | `/order-confirmation` | Order confirmation | |
-
-## Roadmap
-
-- Order history via Firestore
-- Persist cart across sessions
-- Real payment integration (Stripe)
-- Backend catalog (Django REST Framework)
-
-## License
-
-MIT# BookNest
+ 
+ 
